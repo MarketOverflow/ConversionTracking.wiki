@@ -6,7 +6,7 @@ Pixel
 
 On the relevant webpages that the user will visit you can add this line of code:
 
-<img src="https://overflow.com.au/pixel?id=&status=" alt=""  width="1" height="1"/>  
+`<img src="https://overflow.com.au/pixel?id=&status=" alt=""  width="1" height="1"/>  `
 
 You need to specify the tracking id which we will provide to you and the status which is **applied** or **funded**
 
