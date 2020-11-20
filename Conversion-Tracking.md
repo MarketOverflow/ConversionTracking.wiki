@@ -12,7 +12,7 @@ You need to specify the tracking id which we will provide to you and the status 
 
 S2S
 
-Or you can do it server-side and submit the data via **GET ** through:
+Or you can do it server-side and submit the data via **GET** through:
 
 https://overflow.com.au/Conversion/S2S?id=&status=
 
